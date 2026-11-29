@@ -27,7 +27,7 @@ class _MasbahaScreenState extends State<MasbahaScreen> {
   static int  _count = 0;
   static int _target = 33;
   static  int _rounds = 0;
-  static  int _todayTotal = 154;
+  static  int _todayTotal = 0;
   static const List<String> _targets = ['33', '100', '1000', 'حر'];
   static int _selectedTargetIndex = 0;
   static const List<String> _adhkar = [
